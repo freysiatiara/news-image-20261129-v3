@@ -10,6 +10,9 @@ breadth 31 -> 46, a lead that carries the Spain RESULT, and the missing
 marquee stories of the day.
 """
 import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 from draw import (Canvas, CREAM, INK, RED, NAVY, GREY, LIGHT, WHITE, GOLD,
                   GREEN, BLUE, SKY, SEA, LAND, ORANGE, SCENES, BADGE_COLORS,
